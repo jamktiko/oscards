@@ -3,9 +3,7 @@
 name: Yksikkötestit
 
 on:
-  push:
   pull_request:
-  workflow_dispatch:
 
 jobs:
   vitest:
