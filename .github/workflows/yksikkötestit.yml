@@ -1,4 +1,4 @@
-# Yksikkötestit suoritetaan mergecommitissa testihaaraan.
+# Yksikkötestit suoritetaan mergecommitissa testihaaraan
 name: Yksikkötestit
 
 on:

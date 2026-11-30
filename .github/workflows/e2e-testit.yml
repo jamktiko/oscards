@@ -1,4 +1,4 @@
-# E2E-testit suoritetaan mergecommitissa testihaaraan.
+# E2E-testit suoritetaan mergecommitissa testihaaraan
 name: E2E-testit
 
 on:
