@@ -1,6 +1,4 @@
-
 # Oscards
-
 
 ## Description
 
@@ -24,14 +22,16 @@ Uusia, itselle mielenkiintoiselta vaikuttavia elokuvia on myös mahdollista lis�
 ### Installing
 
 Clone repository:
+
 ```
   git clone https://github.com/jamktiko/oscards.git
 ```
+
 Install dependencies:
+
 ```
   npm install
 ```
-  
 
 ### Executing program
 
@@ -41,6 +41,25 @@ Launch a local server
 npm run dev
 ```
 
+## E2E tests
+
+Start the app in one terminal:
+
+```sh
+npm run dev
+```
+
+Then run the Cypress tests in another terminal:
+
+```sh
+npm run test:e2e
+```
+
+### Tekoäly
+
+Yksikkötestit ovat tehty copilot:in yhteistyö voimin
+
+E2E-testit ovat tehty copilot:in yhteistyö voimin
 
 ## Authors
 
